@@ -1,0 +1,1502 @@
+[
+  {
+    "url": "https://quickmed.com/patient/1",
+    "original_length": 828,
+    "cleaned_length": 330,
+    "metadata": {
+      "title": "Patient Medical Record #1",
+      "paragraphs": [
+        "Patient ID: QM-00001",
+        "Patient Name: Patient Rahul 1",
+        "SSN: 100-10-1000",
+        "Email: patient0@hospital.com",
+        "Phone: (555) 123-4567"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "100-10-1000"
+      ],
+      "Email": [
+        "patient0@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0000"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #1 Medical Report Patient ID: QM-00001 Patient Name: Patient Rahul 1 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (555) 123-4567 Credit Card: [CC_REDACTED] Diagnosis: Type..."
+  },
+  {
+    "url": "https://quickmed.com/patient/2",
+    "original_length": 828,
+    "cleaned_length": 330,
+    "metadata": {
+      "title": "Patient Medical Record #2",
+      "paragraphs": [
+        "Patient ID: QM-00002",
+        "Patient Name: Patient Rahul 2",
+        "SSN: 101-11-1001",
+        "Email: patient1@hospital.com",
+        "Phone: (556) 124-4568"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "101-11-1001"
+      ],
+      "Email": [
+        "patient1@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0001"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #2 Medical Report Patient ID: QM-00002 Patient Name: Patient Rahul 2 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (556) 124-4568 Credit Card: [CC_REDACTED] Diagnosis: Type..."
+  },
+  {
+    "url": "https://quickmed.com/patient/3",
+    "original_length": 828,
+    "cleaned_length": 330,
+    "metadata": {
+      "title": "Patient Medical Record #3",
+      "paragraphs": [
+        "Patient ID: QM-00003",
+        "Patient Name: Patient Rahul 3",
+        "SSN: 102-12-1002",
+        "Email: patient2@hospital.com",
+        "Phone: (557) 125-4569"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "102-12-1002"
+      ],
+      "Email": [
+        "patient2@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0002"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #3 Medical Report Patient ID: QM-00003 Patient Name: Patient Rahul 3 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (557) 125-4569 Credit Card: [CC_REDACTED] Diagnosis: Type..."
+  },
+  {
+    "url": "https://quickmed.com/patient/4",
+    "original_length": 828,
+    "cleaned_length": 330,
+    "metadata": {
+      "title": "Patient Medical Record #4",
+      "paragraphs": [
+        "Patient ID: QM-00004",
+        "Patient Name: Patient Rahul 4",
+        "SSN: 103-13-1003",
+        "Email: patient3@hospital.com",
+        "Phone: (558) 126-4570"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "103-13-1003"
+      ],
+      "Email": [
+        "patient3@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0003"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #4 Medical Report Patient ID: QM-00004 Patient Name: Patient Rahul 4 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (558) 126-4570 Credit Card: [CC_REDACTED] Diagnosis: Type..."
+  },
+  {
+    "url": "https://quickmed.com/patient/5",
+    "original_length": 828,
+    "cleaned_length": 330,
+    "metadata": {
+      "title": "Patient Medical Record #5",
+      "paragraphs": [
+        "Patient ID: QM-00005",
+        "Patient Name: Patient Rahul 5",
+        "SSN: 104-14-1004",
+        "Email: patient4@hospital.com",
+        "Phone: (559) 127-4571"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "104-14-1004"
+      ],
+      "Email": [
+        "patient4@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0004"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #5 Medical Report Patient ID: QM-00005 Patient Name: Patient Rahul 5 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (559) 127-4571 Credit Card: [CC_REDACTED] Diagnosis: Type..."
+  },
+  {
+    "url": "https://quickmed.com/patient/6",
+    "original_length": 828,
+    "cleaned_length": 330,
+    "metadata": {
+      "title": "Patient Medical Record #6",
+      "paragraphs": [
+        "Patient ID: QM-00006",
+        "Patient Name: Patient Rahul 6",
+        "SSN: 105-15-1005",
+        "Email: patient5@hospital.com",
+        "Phone: (560) 128-4572"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "105-15-1005"
+      ],
+      "Email": [
+        "patient5@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0005"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #6 Medical Report Patient ID: QM-00006 Patient Name: Patient Rahul 6 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (560) 128-4572 Credit Card: [CC_REDACTED] Diagnosis: Type..."
+  },
+  {
+    "url": "https://quickmed.com/patient/7",
+    "original_length": 828,
+    "cleaned_length": 330,
+    "metadata": {
+      "title": "Patient Medical Record #7",
+      "paragraphs": [
+        "Patient ID: QM-00007",
+        "Patient Name: Patient Rahul 7",
+        "SSN: 106-16-1006",
+        "Email: patient6@hospital.com",
+        "Phone: (561) 129-4573"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "106-16-1006"
+      ],
+      "Email": [
+        "patient6@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0006"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #7 Medical Report Patient ID: QM-00007 Patient Name: Patient Rahul 7 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (561) 129-4573 Credit Card: [CC_REDACTED] Diagnosis: Type..."
+  },
+  {
+    "url": "https://quickmed.com/patient/8",
+    "original_length": 828,
+    "cleaned_length": 330,
+    "metadata": {
+      "title": "Patient Medical Record #8",
+      "paragraphs": [
+        "Patient ID: QM-00008",
+        "Patient Name: Patient Rahul 8",
+        "SSN: 107-17-1007",
+        "Email: patient7@hospital.com",
+        "Phone: (562) 130-4574"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "107-17-1007"
+      ],
+      "Email": [
+        "patient7@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0007"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #8 Medical Report Patient ID: QM-00008 Patient Name: Patient Rahul 8 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (562) 130-4574 Credit Card: [CC_REDACTED] Diagnosis: Type..."
+  },
+  {
+    "url": "https://quickmed.com/patient/9",
+    "original_length": 828,
+    "cleaned_length": 330,
+    "metadata": {
+      "title": "Patient Medical Record #9",
+      "paragraphs": [
+        "Patient ID: QM-00009",
+        "Patient Name: Patient Rahul 9",
+        "SSN: 108-18-1008",
+        "Email: patient8@hospital.com",
+        "Phone: (563) 131-4575"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "108-18-1008"
+      ],
+      "Email": [
+        "patient8@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0008"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #9 Medical Report Patient ID: QM-00009 Patient Name: Patient Rahul 9 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (563) 131-4575 Credit Card: [CC_REDACTED] Diagnosis: Type..."
+  },
+  {
+    "url": "https://quickmed.com/patient/10",
+    "original_length": 830,
+    "cleaned_length": 332,
+    "metadata": {
+      "title": "Patient Medical Record #10",
+      "paragraphs": [
+        "Patient ID: QM-00010",
+        "Patient Name: Patient Rahul 10",
+        "SSN: 109-19-1009",
+        "Email: patient9@hospital.com",
+        "Phone: (564) 132-4576"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "109-19-1009"
+      ],
+      "Email": [
+        "patient9@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0009"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #10 Medical Report Patient ID: QM-00010 Patient Name: Patient Rahul 10 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (564) 132-4576 Credit Card: [CC_REDACTED] Diagnosis: Ty..."
+  },
+  {
+    "url": "https://quickmed.com/patient/11",
+    "original_length": 831,
+    "cleaned_length": 333,
+    "metadata": {
+      "title": "Patient Medical Record #11",
+      "paragraphs": [
+        "Patient ID: QM-00011",
+        "Patient Name: Patient Rahul 11",
+        "SSN: 110-20-1010",
+        "Email: patient10@hospital.com",
+        "Phone: (565) 133-4577"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "110-20-1010"
+      ],
+      "Email": [
+        "patient10@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0010"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #11 Medical Report Patient ID: QM-00011 Patient Name: Patient Rahul 11 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (565) 133-4577 Credit Card: [CC_REDACTED] Diagnosis: Ty..."
+  },
+  {
+    "url": "https://quickmed.com/patient/12",
+    "original_length": 831,
+    "cleaned_length": 333,
+    "metadata": {
+      "title": "Patient Medical Record #12",
+      "paragraphs": [
+        "Patient ID: QM-00012",
+        "Patient Name: Patient Rahul 12",
+        "SSN: 111-21-1011",
+        "Email: patient11@hospital.com",
+        "Phone: (566) 134-4578"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "111-21-1011"
+      ],
+      "Email": [
+        "patient11@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0011"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #12 Medical Report Patient ID: QM-00012 Patient Name: Patient Rahul 12 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (566) 134-4578 Credit Card: [CC_REDACTED] Diagnosis: Ty..."
+  },
+  {
+    "url": "https://quickmed.com/patient/13",
+    "original_length": 831,
+    "cleaned_length": 333,
+    "metadata": {
+      "title": "Patient Medical Record #13",
+      "paragraphs": [
+        "Patient ID: QM-00013",
+        "Patient Name: Patient Rahul 13",
+        "SSN: 112-22-1012",
+        "Email: patient12@hospital.com",
+        "Phone: (567) 135-4579"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "112-22-1012"
+      ],
+      "Email": [
+        "patient12@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0012"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #13 Medical Report Patient ID: QM-00013 Patient Name: Patient Rahul 13 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (567) 135-4579 Credit Card: [CC_REDACTED] Diagnosis: Ty..."
+  },
+  {
+    "url": "https://quickmed.com/patient/14",
+    "original_length": 831,
+    "cleaned_length": 333,
+    "metadata": {
+      "title": "Patient Medical Record #14",
+      "paragraphs": [
+        "Patient ID: QM-00014",
+        "Patient Name: Patient Rahul 14",
+        "SSN: 113-23-1013",
+        "Email: patient13@hospital.com",
+        "Phone: (568) 136-4580"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "113-23-1013"
+      ],
+      "Email": [
+        "patient13@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0013"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #14 Medical Report Patient ID: QM-00014 Patient Name: Patient Rahul 14 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (568) 136-4580 Credit Card: [CC_REDACTED] Diagnosis: Ty..."
+  },
+  {
+    "url": "https://quickmed.com/patient/15",
+    "original_length": 831,
+    "cleaned_length": 333,
+    "metadata": {
+      "title": "Patient Medical Record #15",
+      "paragraphs": [
+        "Patient ID: QM-00015",
+        "Patient Name: Patient Rahul 15",
+        "SSN: 114-24-1014",
+        "Email: patient14@hospital.com",
+        "Phone: (569) 137-4581"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "114-24-1014"
+      ],
+      "Email": [
+        "patient14@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0014"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #15 Medical Report Patient ID: QM-00015 Patient Name: Patient Rahul 15 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (569) 137-4581 Credit Card: [CC_REDACTED] Diagnosis: Ty..."
+  },
+  {
+    "url": "https://quickmed.com/patient/16",
+    "original_length": 831,
+    "cleaned_length": 333,
+    "metadata": {
+      "title": "Patient Medical Record #16",
+      "paragraphs": [
+        "Patient ID: QM-00016",
+        "Patient Name: Patient Rahul 16",
+        "SSN: 115-25-1015",
+        "Email: patient15@hospital.com",
+        "Phone: (570) 138-4582"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "115-25-1015"
+      ],
+      "Email": [
+        "patient15@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0015"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #16 Medical Report Patient ID: QM-00016 Patient Name: Patient Rahul 16 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (570) 138-4582 Credit Card: [CC_REDACTED] Diagnosis: Ty..."
+  },
+  {
+    "url": "https://quickmed.com/patient/17",
+    "original_length": 831,
+    "cleaned_length": 333,
+    "metadata": {
+      "title": "Patient Medical Record #17",
+      "paragraphs": [
+        "Patient ID: QM-00017",
+        "Patient Name: Patient Rahul 17",
+        "SSN: 116-26-1016",
+        "Email: patient16@hospital.com",
+        "Phone: (571) 139-4583"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "116-26-1016"
+      ],
+      "Email": [
+        "patient16@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0016"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #17 Medical Report Patient ID: QM-00017 Patient Name: Patient Rahul 17 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (571) 139-4583 Credit Card: [CC_REDACTED] Diagnosis: Ty..."
+  },
+  {
+    "url": "https://quickmed.com/patient/18",
+    "original_length": 831,
+    "cleaned_length": 333,
+    "metadata": {
+      "title": "Patient Medical Record #18",
+      "paragraphs": [
+        "Patient ID: QM-00018",
+        "Patient Name: Patient Rahul 18",
+        "SSN: 117-27-1017",
+        "Email: patient17@hospital.com",
+        "Phone: (572) 140-4584"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "117-27-1017"
+      ],
+      "Email": [
+        "patient17@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0017"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #18 Medical Report Patient ID: QM-00018 Patient Name: Patient Rahul 18 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (572) 140-4584 Credit Card: [CC_REDACTED] Diagnosis: Ty..."
+  },
+  {
+    "url": "https://quickmed.com/patient/19",
+    "original_length": 831,
+    "cleaned_length": 333,
+    "metadata": {
+      "title": "Patient Medical Record #19",
+      "paragraphs": [
+        "Patient ID: QM-00019",
+        "Patient Name: Patient Rahul 19",
+        "SSN: 118-28-1018",
+        "Email: patient18@hospital.com",
+        "Phone: (573) 141-4585"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "118-28-1018"
+      ],
+      "Email": [
+        "patient18@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0018"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #19 Medical Report Patient ID: QM-00019 Patient Name: Patient Rahul 19 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (573) 141-4585 Credit Card: [CC_REDACTED] Diagnosis: Ty..."
+  },
+  {
+    "url": "https://quickmed.com/patient/20",
+    "original_length": 831,
+    "cleaned_length": 333,
+    "metadata": {
+      "title": "Patient Medical Record #20",
+      "paragraphs": [
+        "Patient ID: QM-00020",
+        "Patient Name: Patient Rahul 20",
+        "SSN: 119-29-1019",
+        "Email: patient19@hospital.com",
+        "Phone: (574) 142-4586"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "119-29-1019"
+      ],
+      "Email": [
+        "patient19@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0019"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #20 Medical Report Patient ID: QM-00020 Patient Name: Patient Rahul 20 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (574) 142-4586 Credit Card: [CC_REDACTED] Diagnosis: Ty..."
+  },
+  {
+    "url": "https://quickmed.com/patient/21",
+    "original_length": 831,
+    "cleaned_length": 333,
+    "metadata": {
+      "title": "Patient Medical Record #21",
+      "paragraphs": [
+        "Patient ID: QM-00021",
+        "Patient Name: Patient Rahul 21",
+        "SSN: 120-30-1020",
+        "Email: patient20@hospital.com",
+        "Phone: (575) 143-4587"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "120-30-1020"
+      ],
+      "Email": [
+        "patient20@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0020"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #21 Medical Report Patient ID: QM-00021 Patient Name: Patient Rahul 21 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (575) 143-4587 Credit Card: [CC_REDACTED] Diagnosis: Ty..."
+  },
+  {
+    "url": "https://quickmed.com/patient/22",
+    "original_length": 831,
+    "cleaned_length": 333,
+    "metadata": {
+      "title": "Patient Medical Record #22",
+      "paragraphs": [
+        "Patient ID: QM-00022",
+        "Patient Name: Patient Rahul 22",
+        "SSN: 121-31-1021",
+        "Email: patient21@hospital.com",
+        "Phone: (576) 144-4588"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "121-31-1021"
+      ],
+      "Email": [
+        "patient21@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0021"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #22 Medical Report Patient ID: QM-00022 Patient Name: Patient Rahul 22 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (576) 144-4588 Credit Card: [CC_REDACTED] Diagnosis: Ty..."
+  },
+  {
+    "url": "https://quickmed.com/patient/23",
+    "original_length": 831,
+    "cleaned_length": 333,
+    "metadata": {
+      "title": "Patient Medical Record #23",
+      "paragraphs": [
+        "Patient ID: QM-00023",
+        "Patient Name: Patient Rahul 23",
+        "SSN: 122-32-1022",
+        "Email: patient22@hospital.com",
+        "Phone: (577) 145-4589"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "122-32-1022"
+      ],
+      "Email": [
+        "patient22@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0022"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #23 Medical Report Patient ID: QM-00023 Patient Name: Patient Rahul 23 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (577) 145-4589 Credit Card: [CC_REDACTED] Diagnosis: Ty..."
+  },
+  {
+    "url": "https://quickmed.com/patient/24",
+    "original_length": 831,
+    "cleaned_length": 333,
+    "metadata": {
+      "title": "Patient Medical Record #24",
+      "paragraphs": [
+        "Patient ID: QM-00024",
+        "Patient Name: Patient Rahul 24",
+        "SSN: 123-33-1023",
+        "Email: patient23@hospital.com",
+        "Phone: (578) 146-4590"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "123-33-1023"
+      ],
+      "Email": [
+        "patient23@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0023"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #24 Medical Report Patient ID: QM-00024 Patient Name: Patient Rahul 24 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (578) 146-4590 Credit Card: [CC_REDACTED] Diagnosis: Ty..."
+  },
+  {
+    "url": "https://quickmed.com/patient/25",
+    "original_length": 831,
+    "cleaned_length": 333,
+    "metadata": {
+      "title": "Patient Medical Record #25",
+      "paragraphs": [
+        "Patient ID: QM-00025",
+        "Patient Name: Patient Rahul 25",
+        "SSN: 124-34-1024",
+        "Email: patient24@hospital.com",
+        "Phone: (579) 147-4591"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "124-34-1024"
+      ],
+      "Email": [
+        "patient24@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0024"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #25 Medical Report Patient ID: QM-00025 Patient Name: Patient Rahul 25 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (579) 147-4591 Credit Card: [CC_REDACTED] Diagnosis: Ty..."
+  },
+  {
+    "url": "https://quickmed.com/patient/26",
+    "original_length": 831,
+    "cleaned_length": 333,
+    "metadata": {
+      "title": "Patient Medical Record #26",
+      "paragraphs": [
+        "Patient ID: QM-00026",
+        "Patient Name: Patient Rahul 26",
+        "SSN: 125-35-1025",
+        "Email: patient25@hospital.com",
+        "Phone: (580) 148-4592"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "125-35-1025"
+      ],
+      "Email": [
+        "patient25@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0025"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #26 Medical Report Patient ID: QM-00026 Patient Name: Patient Rahul 26 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (580) 148-4592 Credit Card: [CC_REDACTED] Diagnosis: Ty..."
+  },
+  {
+    "url": "https://quickmed.com/patient/27",
+    "original_length": 831,
+    "cleaned_length": 333,
+    "metadata": {
+      "title": "Patient Medical Record #27",
+      "paragraphs": [
+        "Patient ID: QM-00027",
+        "Patient Name: Patient Rahul 27",
+        "SSN: 126-36-1026",
+        "Email: patient26@hospital.com",
+        "Phone: (581) 149-4593"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "126-36-1026"
+      ],
+      "Email": [
+        "patient26@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0026"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #27 Medical Report Patient ID: QM-00027 Patient Name: Patient Rahul 27 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (581) 149-4593 Credit Card: [CC_REDACTED] Diagnosis: Ty..."
+  },
+  {
+    "url": "https://quickmed.com/patient/28",
+    "original_length": 831,
+    "cleaned_length": 333,
+    "metadata": {
+      "title": "Patient Medical Record #28",
+      "paragraphs": [
+        "Patient ID: QM-00028",
+        "Patient Name: Patient Rahul 28",
+        "SSN: 127-37-1027",
+        "Email: patient27@hospital.com",
+        "Phone: (582) 150-4594"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "127-37-1027"
+      ],
+      "Email": [
+        "patient27@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0027"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #28 Medical Report Patient ID: QM-00028 Patient Name: Patient Rahul 28 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (582) 150-4594 Credit Card: [CC_REDACTED] Diagnosis: Ty..."
+  },
+  {
+    "url": "https://quickmed.com/patient/29",
+    "original_length": 831,
+    "cleaned_length": 333,
+    "metadata": {
+      "title": "Patient Medical Record #29",
+      "paragraphs": [
+        "Patient ID: QM-00029",
+        "Patient Name: Patient Rahul 29",
+        "SSN: 128-38-1028",
+        "Email: patient28@hospital.com",
+        "Phone: (583) 151-4595"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "128-38-1028"
+      ],
+      "Email": [
+        "patient28@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0028"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #29 Medical Report Patient ID: QM-00029 Patient Name: Patient Rahul 29 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (583) 151-4595 Credit Card: [CC_REDACTED] Diagnosis: Ty..."
+  },
+  {
+    "url": "https://quickmed.com/patient/30",
+    "original_length": 831,
+    "cleaned_length": 333,
+    "metadata": {
+      "title": "Patient Medical Record #30",
+      "paragraphs": [
+        "Patient ID: QM-00030",
+        "Patient Name: Patient Rahul 30",
+        "SSN: 129-39-1029",
+        "Email: patient29@hospital.com",
+        "Phone: (584) 152-4596"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "129-39-1029"
+      ],
+      "Email": [
+        "patient29@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0029"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #30 Medical Report Patient ID: QM-00030 Patient Name: Patient Rahul 30 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (584) 152-4596 Credit Card: [CC_REDACTED] Diagnosis: Ty..."
+  },
+  {
+    "url": "https://quickmed.com/patient/31",
+    "original_length": 831,
+    "cleaned_length": 333,
+    "metadata": {
+      "title": "Patient Medical Record #31",
+      "paragraphs": [
+        "Patient ID: QM-00031",
+        "Patient Name: Patient Rahul 31",
+        "SSN: 130-40-1030",
+        "Email: patient30@hospital.com",
+        "Phone: (585) 153-4597"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "130-40-1030"
+      ],
+      "Email": [
+        "patient30@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0030"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #31 Medical Report Patient ID: QM-00031 Patient Name: Patient Rahul 31 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (585) 153-4597 Credit Card: [CC_REDACTED] Diagnosis: Ty..."
+  },
+  {
+    "url": "https://quickmed.com/patient/32",
+    "original_length": 831,
+    "cleaned_length": 333,
+    "metadata": {
+      "title": "Patient Medical Record #32",
+      "paragraphs": [
+        "Patient ID: QM-00032",
+        "Patient Name: Patient Rahul 32",
+        "SSN: 131-41-1031",
+        "Email: patient31@hospital.com",
+        "Phone: (586) 154-4598"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "131-41-1031"
+      ],
+      "Email": [
+        "patient31@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0031"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #32 Medical Report Patient ID: QM-00032 Patient Name: Patient Rahul 32 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (586) 154-4598 Credit Card: [CC_REDACTED] Diagnosis: Ty..."
+  },
+  {
+    "url": "https://quickmed.com/patient/33",
+    "original_length": 831,
+    "cleaned_length": 333,
+    "metadata": {
+      "title": "Patient Medical Record #33",
+      "paragraphs": [
+        "Patient ID: QM-00033",
+        "Patient Name: Patient Rahul 33",
+        "SSN: 132-42-1032",
+        "Email: patient32@hospital.com",
+        "Phone: (587) 155-4599"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "132-42-1032"
+      ],
+      "Email": [
+        "patient32@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0032"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #33 Medical Report Patient ID: QM-00033 Patient Name: Patient Rahul 33 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (587) 155-4599 Credit Card: [CC_REDACTED] Diagnosis: Ty..."
+  },
+  {
+    "url": "https://quickmed.com/patient/34",
+    "original_length": 831,
+    "cleaned_length": 333,
+    "metadata": {
+      "title": "Patient Medical Record #34",
+      "paragraphs": [
+        "Patient ID: QM-00034",
+        "Patient Name: Patient Rahul 34",
+        "SSN: 133-43-1033",
+        "Email: patient33@hospital.com",
+        "Phone: (588) 156-4600"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "133-43-1033"
+      ],
+      "Email": [
+        "patient33@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0033"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #34 Medical Report Patient ID: QM-00034 Patient Name: Patient Rahul 34 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (588) 156-4600 Credit Card: [CC_REDACTED] Diagnosis: Ty..."
+  },
+  {
+    "url": "https://quickmed.com/patient/35",
+    "original_length": 831,
+    "cleaned_length": 333,
+    "metadata": {
+      "title": "Patient Medical Record #35",
+      "paragraphs": [
+        "Patient ID: QM-00035",
+        "Patient Name: Patient Rahul 35",
+        "SSN: 134-44-1034",
+        "Email: patient34@hospital.com",
+        "Phone: (589) 157-4601"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "134-44-1034"
+      ],
+      "Email": [
+        "patient34@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0034"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #35 Medical Report Patient ID: QM-00035 Patient Name: Patient Rahul 35 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (589) 157-4601 Credit Card: [CC_REDACTED] Diagnosis: Ty..."
+  },
+  {
+    "url": "https://quickmed.com/patient/36",
+    "original_length": 831,
+    "cleaned_length": 333,
+    "metadata": {
+      "title": "Patient Medical Record #36",
+      "paragraphs": [
+        "Patient ID: QM-00036",
+        "Patient Name: Patient Rahul 36",
+        "SSN: 135-45-1035",
+        "Email: patient35@hospital.com",
+        "Phone: (590) 158-4602"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "135-45-1035"
+      ],
+      "Email": [
+        "patient35@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0035"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #36 Medical Report Patient ID: QM-00036 Patient Name: Patient Rahul 36 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (590) 158-4602 Credit Card: [CC_REDACTED] Diagnosis: Ty..."
+  },
+  {
+    "url": "https://quickmed.com/patient/37",
+    "original_length": 831,
+    "cleaned_length": 333,
+    "metadata": {
+      "title": "Patient Medical Record #37",
+      "paragraphs": [
+        "Patient ID: QM-00037",
+        "Patient Name: Patient Rahul 37",
+        "SSN: 136-46-1036",
+        "Email: patient36@hospital.com",
+        "Phone: (591) 159-4603"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "136-46-1036"
+      ],
+      "Email": [
+        "patient36@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0036"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #37 Medical Report Patient ID: QM-00037 Patient Name: Patient Rahul 37 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (591) 159-4603 Credit Card: [CC_REDACTED] Diagnosis: Ty..."
+  },
+  {
+    "url": "https://quickmed.com/patient/38",
+    "original_length": 831,
+    "cleaned_length": 333,
+    "metadata": {
+      "title": "Patient Medical Record #38",
+      "paragraphs": [
+        "Patient ID: QM-00038",
+        "Patient Name: Patient Rahul 38",
+        "SSN: 137-47-1037",
+        "Email: patient37@hospital.com",
+        "Phone: (592) 160-4604"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "137-47-1037"
+      ],
+      "Email": [
+        "patient37@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0037"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #38 Medical Report Patient ID: QM-00038 Patient Name: Patient Rahul 38 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (592) 160-4604 Credit Card: [CC_REDACTED] Diagnosis: Ty..."
+  },
+  {
+    "url": "https://quickmed.com/patient/39",
+    "original_length": 831,
+    "cleaned_length": 333,
+    "metadata": {
+      "title": "Patient Medical Record #39",
+      "paragraphs": [
+        "Patient ID: QM-00039",
+        "Patient Name: Patient Rahul 39",
+        "SSN: 138-48-1038",
+        "Email: patient38@hospital.com",
+        "Phone: (593) 161-4605"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "138-48-1038"
+      ],
+      "Email": [
+        "patient38@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0038"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #39 Medical Report Patient ID: QM-00039 Patient Name: Patient Rahul 39 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (593) 161-4605 Credit Card: [CC_REDACTED] Diagnosis: Ty..."
+  },
+  {
+    "url": "https://quickmed.com/patient/40",
+    "original_length": 831,
+    "cleaned_length": 333,
+    "metadata": {
+      "title": "Patient Medical Record #40",
+      "paragraphs": [
+        "Patient ID: QM-00040",
+        "Patient Name: Patient Rahul 40",
+        "SSN: 139-49-1039",
+        "Email: patient39@hospital.com",
+        "Phone: (594) 162-4606"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "139-49-1039"
+      ],
+      "Email": [
+        "patient39@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0039"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #40 Medical Report Patient ID: QM-00040 Patient Name: Patient Rahul 40 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (594) 162-4606 Credit Card: [CC_REDACTED] Diagnosis: Ty..."
+  },
+  {
+    "url": "https://quickmed.com/patient/41",
+    "original_length": 831,
+    "cleaned_length": 333,
+    "metadata": {
+      "title": "Patient Medical Record #41",
+      "paragraphs": [
+        "Patient ID: QM-00041",
+        "Patient Name: Patient Rahul 41",
+        "SSN: 140-50-1040",
+        "Email: patient40@hospital.com",
+        "Phone: (595) 163-4607"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "140-50-1040"
+      ],
+      "Email": [
+        "patient40@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0040"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #41 Medical Report Patient ID: QM-00041 Patient Name: Patient Rahul 41 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (595) 163-4607 Credit Card: [CC_REDACTED] Diagnosis: Ty..."
+  },
+  {
+    "url": "https://quickmed.com/patient/42",
+    "original_length": 831,
+    "cleaned_length": 333,
+    "metadata": {
+      "title": "Patient Medical Record #42",
+      "paragraphs": [
+        "Patient ID: QM-00042",
+        "Patient Name: Patient Rahul 42",
+        "SSN: 141-51-1041",
+        "Email: patient41@hospital.com",
+        "Phone: (596) 164-4608"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "141-51-1041"
+      ],
+      "Email": [
+        "patient41@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0041"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #42 Medical Report Patient ID: QM-00042 Patient Name: Patient Rahul 42 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (596) 164-4608 Credit Card: [CC_REDACTED] Diagnosis: Ty..."
+  },
+  {
+    "url": "https://quickmed.com/patient/43",
+    "original_length": 831,
+    "cleaned_length": 333,
+    "metadata": {
+      "title": "Patient Medical Record #43",
+      "paragraphs": [
+        "Patient ID: QM-00043",
+        "Patient Name: Patient Rahul 43",
+        "SSN: 142-52-1042",
+        "Email: patient42@hospital.com",
+        "Phone: (597) 165-4609"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "142-52-1042"
+      ],
+      "Email": [
+        "patient42@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0042"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #43 Medical Report Patient ID: QM-00043 Patient Name: Patient Rahul 43 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (597) 165-4609 Credit Card: [CC_REDACTED] Diagnosis: Ty..."
+  },
+  {
+    "url": "https://quickmed.com/patient/44",
+    "original_length": 831,
+    "cleaned_length": 333,
+    "metadata": {
+      "title": "Patient Medical Record #44",
+      "paragraphs": [
+        "Patient ID: QM-00044",
+        "Patient Name: Patient Rahul 44",
+        "SSN: 143-53-1043",
+        "Email: patient43@hospital.com",
+        "Phone: (598) 166-4610"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "143-53-1043"
+      ],
+      "Email": [
+        "patient43@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0043"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #44 Medical Report Patient ID: QM-00044 Patient Name: Patient Rahul 44 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (598) 166-4610 Credit Card: [CC_REDACTED] Diagnosis: Ty..."
+  },
+  {
+    "url": "https://quickmed.com/patient/45",
+    "original_length": 831,
+    "cleaned_length": 333,
+    "metadata": {
+      "title": "Patient Medical Record #45",
+      "paragraphs": [
+        "Patient ID: QM-00045",
+        "Patient Name: Patient Rahul 45",
+        "SSN: 144-54-1044",
+        "Email: patient44@hospital.com",
+        "Phone: (599) 167-4611"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "144-54-1044"
+      ],
+      "Email": [
+        "patient44@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0044"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #45 Medical Report Patient ID: QM-00045 Patient Name: Patient Rahul 45 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (599) 167-4611 Credit Card: [CC_REDACTED] Diagnosis: Ty..."
+  },
+  {
+    "url": "https://quickmed.com/patient/46",
+    "original_length": 831,
+    "cleaned_length": 333,
+    "metadata": {
+      "title": "Patient Medical Record #46",
+      "paragraphs": [
+        "Patient ID: QM-00046",
+        "Patient Name: Patient Rahul 46",
+        "SSN: 145-55-1045",
+        "Email: patient45@hospital.com",
+        "Phone: (600) 168-4612"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "145-55-1045"
+      ],
+      "Email": [
+        "patient45@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0045"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #46 Medical Report Patient ID: QM-00046 Patient Name: Patient Rahul 46 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (600) 168-4612 Credit Card: [CC_REDACTED] Diagnosis: Ty..."
+  },
+  {
+    "url": "https://quickmed.com/patient/47",
+    "original_length": 831,
+    "cleaned_length": 333,
+    "metadata": {
+      "title": "Patient Medical Record #47",
+      "paragraphs": [
+        "Patient ID: QM-00047",
+        "Patient Name: Patient Rahul 47",
+        "SSN: 146-56-1046",
+        "Email: patient46@hospital.com",
+        "Phone: (601) 169-4613"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "146-56-1046"
+      ],
+      "Email": [
+        "patient46@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0046"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #47 Medical Report Patient ID: QM-00047 Patient Name: Patient Rahul 47 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (601) 169-4613 Credit Card: [CC_REDACTED] Diagnosis: Ty..."
+  },
+  {
+    "url": "https://quickmed.com/patient/48",
+    "original_length": 831,
+    "cleaned_length": 333,
+    "metadata": {
+      "title": "Patient Medical Record #48",
+      "paragraphs": [
+        "Patient ID: QM-00048",
+        "Patient Name: Patient Rahul 48",
+        "SSN: 147-57-1047",
+        "Email: patient47@hospital.com",
+        "Phone: (602) 170-4614"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "147-57-1047"
+      ],
+      "Email": [
+        "patient47@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0047"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #48 Medical Report Patient ID: QM-00048 Patient Name: Patient Rahul 48 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (602) 170-4614 Credit Card: [CC_REDACTED] Diagnosis: Ty..."
+  },
+  {
+    "url": "https://quickmed.com/patient/49",
+    "original_length": 831,
+    "cleaned_length": 333,
+    "metadata": {
+      "title": "Patient Medical Record #49",
+      "paragraphs": [
+        "Patient ID: QM-00049",
+        "Patient Name: Patient Rahul 49",
+        "SSN: 148-58-1048",
+        "Email: patient48@hospital.com",
+        "Phone: (603) 171-4615"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "148-58-1048"
+      ],
+      "Email": [
+        "patient48@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0048"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #49 Medical Report Patient ID: QM-00049 Patient Name: Patient Rahul 49 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (603) 171-4615 Credit Card: [CC_REDACTED] Diagnosis: Ty..."
+  },
+  {
+    "url": "https://quickmed.com/patient/50",
+    "original_length": 831,
+    "cleaned_length": 333,
+    "metadata": {
+      "title": "Patient Medical Record #50",
+      "paragraphs": [
+        "Patient ID: QM-00050",
+        "Patient Name: Patient Rahul 50",
+        "SSN: 149-59-1049",
+        "Email: patient49@hospital.com",
+        "Phone: (604) 172-4616"
+      ],
+      "headers": [
+        "Medical Report"
+      ]
+    },
+    "pii_detected": {
+      "SSN": [
+        "149-59-1049"
+      ],
+      "Email": [
+        "patient49@hospital.com"
+      ],
+      "Credit Card": [
+        "4532-1234-5678-0049"
+      ]
+    },
+    "redacted_text": "Patient Medical Record #50 Medical Report Patient ID: QM-00050 Patient Name: Patient Rahul 50 SSN: [SSN_REDACTED] Email: [EMAIL_REDACTED] Phone: (604) 172-4616 Credit Card: [CC_REDACTED] Diagnosis: Ty..."
+  }
+]
